@@ -8,12 +8,12 @@ To run a WebSockets [Server](https://github.com/almapro/APLib/wiki/WebSockets\Se
 ### init
 
 This function must be called first to use WebSockets.  
-It accepts an argument which is a function which will handle any message coming from any client.  
+It accepts an argument which is a function which will handle any messages coming from any client.  
 **Example:**  
 ```
 \APLib\WebSockets::init(
     function($client, $message){
-        echo "A client with the IP address '{$client->remoteAddress}' sent: {$message}";
+        echo "A client with the IP address '{$client->remoteAddress}' sent: {$message}\r\n";
     }
 );
 ```
