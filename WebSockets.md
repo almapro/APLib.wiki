@@ -2,7 +2,7 @@
 
 This class is required when using WebSockets support within the library.  
 
-To run a WebSockets [Server](https://github.com/almapro/APLib/wiki/WebSockets----Server), you need to first [initiate](#init) this class with a function that accepts two arguments: a client connection & a message.
+To run a WebSockets [Server](https://github.com/almapro/APLib/wiki/WebSockets\Server), you need to first [initiate](#init) this class with a function that accepts two arguments: a client connection & a message.
 
 ## Functions
 ### init
