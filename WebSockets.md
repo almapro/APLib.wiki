@@ -59,3 +59,10 @@ This function sets the data associated with the client.
 
 This function gets the data associated with the client.  
 By default, this function would return the Array object assigned with the client in [add](#add) function.
+
+## Examples
+
+ - [A simple server](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/Simple-Server/)
+ - [Bind address '0.0.0.0'](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/All-Interfaces-Server/)
+ - [API server](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/API-Server/)
+ - [Apache2 mod_proxy_wstunnel server implementation](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/Apache2-Proxy-Server/)
