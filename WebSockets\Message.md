@@ -1,6 +1,6 @@
 # WebSockets\Message Class
 
-This class implements `\Ratchet\MessageComponentInterface` which creates four function: [onOpen](#onOpen), [onMessage](#onMessage), [onClose](#onClose) & [onError](#onError).  
+This class implements `\Ratchet\MessageComponentInterface` which creates four functions: [onOpen](#onOpen), [onMessage](#onMessage), [onClose](#onClose) & [onError](#onError).  
 
 ## Functions
 ### onOpen
