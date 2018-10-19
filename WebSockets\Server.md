@@ -19,7 +19,7 @@ This function runs the WebSockets server after it's been initialized.
 
 ## Examples
 
- - [A simple server](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-example/Simple-Server/)
- - [Bind address '0.0.0.0'](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-example/All-Interfaces-Server/)
- - [API server](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-example/API-Server/)
- - [Apache2 mod_proxy_wstunnel server implementation](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-example/Apache2-Proxy-Server/)
+ - [A simple server](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/Simple-Server/)
+ - [Bind address '0.0.0.0'](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/All-Interfaces-Server/)
+ - [API server](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/API-Server/)
+ - [Apache2 mod_proxy_wstunnel server implementation](https://github.com/almapro/APLib-Examples/tree/master/WebSockets-examples/Apache2-Proxy-Server/)
